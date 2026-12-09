@@ -25,7 +25,7 @@
     city: '',                            // e.g. 'Bengaluru'
     address: 'Remote · serving clients worldwide',  // office address, or how you work
     delivery: 'about 6 weeks',                 // typical delivery time
-    social: { linkedin: '', instagram: 'https://www.instagram.com/next.genailabs/', facebook: 'https://www.facebook.com/profile.php?id=61597150111657', github: '' },
+    social: { linkedin: 'https://www.linkedin.com/company/nextgen-ailabs/', instagram: 'https://www.instagram.com/next.genailabs/', facebook: 'https://www.facebook.com/profile.php?id=61597150111657', github: '' },
     // International clients: booking link (Calendly, Cal.com, Google Calendar). Empty = "Book a call" buttons stay hidden.
     bookingUrl: '',
     responseTime: 'within one business day',      // shown in "Built for international clients". Make sure you can keep it.
