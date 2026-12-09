@@ -167,7 +167,7 @@ The site is deploy-ready as is. Anything that needs your details is **hidden unt
 | `whatsappNumber` | **Do this first.** Digits with country code, e.g. `919876543210`. Until set, WhatsApp buttons go to the contact page. |
 | `phone` | Shows all Call buttons (mobile bar, menu, hero, footer, contact page). |
 | `email`, `address` | Show in the footer and on the contact page. |
-| `social` | LinkedIn / Instagram / GitHub icons appear only for URLs you set. |
+| `social` | LinkedIn / Instagram / Facebook / GitHub icons appear only for URLs you set. |
 | `pricing` | Package prices. **Current numbers are sample values**; set your real ones. |
 | `startingAt` | "Starting at ₹X" appears on a service card only when you set it. |
 | `delivery`, `whatsappMessage` | Delivery time text and the default WhatsApp message. |
